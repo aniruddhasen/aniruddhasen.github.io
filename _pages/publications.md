@@ -3,7 +3,18 @@ title: "Papers"
 permalink: /publications/
 author_profile: true
 ---
-<ol class="publications">
+<ol reversed start = "8" class="publications">
+<li>
+<strong>State Synthesis with an NP oracle</strong><br>
+Aniruddha Sen <br>
+Preprint (2026) <br>
+<a href="https://arxiv.org/abs/2611.02370">(arXiv)</a>
+
+<details>
+<summary>Abstract</summary>
+In this note, I describe a quantum algorithm that prepares an arbitrary state \(|\psi\rangle\) to inverse exponential precision in polynomial time by making queries to an \(\mathsf{NP}\) oracle, assuming one can directly query entries of the state vector corresponding to \(|\psi\rangle\). The previous best upper bound on the complexity class required by an oracle for this task was \(\mathsf{PP}\). I provide evidence that \(\mathsf{NP}\) is the best possible upper bound by showing that any quantum algorithm using a \(\mathsf{P}\) oracle, or even a \(\mathsf{P/poly}\) oracle, requires exponentially many queries. I also discuss some implications of this result for the \(\mathsf{QMA}\) search-to-decision problem and unitary synthesis.
+</details>
+</li>
 
 <li>
 <strong>Local random quantum circuits converge to the Porter-Thomas distribution in polynomial depth</strong><br>
