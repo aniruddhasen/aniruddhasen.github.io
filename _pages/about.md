@@ -19,7 +19,7 @@ I previously graduated from the [University of Massachusetts Amherst](https://ww
 <li>
 <strong>Nearly Time-Optimal Pure State Tomography with Pauli Measurements</strong><br>
 Sabee Grewal, Meghal Gupta, William He, Aniruddha Sen, Mihir Singhal<br>
-FOCS 2026<br>
+FOCS 2026, QIP 2027<br>
 <a href="https://arxiv.org/abs/2601.04444">(arXiv)</a>
 
 <details>
